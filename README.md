@@ -6,14 +6,14 @@ Everything here uses synthetic data and my own write-ups.
 
 ---
 
-#### 🔨 What I'm building here
+#### 🔨 What I've built here
 
 | Project | What you'll find |
 |---|---|
 | [**Fraud typology playbook**](https://github.com/olasubomiafonja/fraud-typology-playbook) ✅ | How the main fraud patterns in Nigerian fintech work, the red flags, how to investigate them and the controls that stop them |
 | [**Fraud detection SQL lab**](https://github.com/olasubomiafonja/fraud-detection-sql-lab) ✅ | A synthetic lending and wallet dataset, with the queries I'd use to find mules, shared devices, velocity spikes and repeat defaulters |
-| **Fraud desk templates** | An investigation SOP, case write-up, STR narrative structure and monthly fraud report you can adapt |
-| **Fraud tools** | Small browser tools: a rule tester, a mule account scorer, an STR narrative builder and a fraud loss calculator |
+| [**Fraud desk templates**](https://github.com/olasubomiafonja/fraud-desk-templates) ✅ | An investigation SOP, case write-up, STR narrative structure and monthly fraud report you can adapt |
+| [**Fraud tools**](https://olasubomiafonja.github.io/fraud-tools/) ✅ | Small browser tools: a rule tester, a mule account scorer, an STR narrative builder and a fraud loss calculator |
 
 #### 🧠 Things I believe about fraud
 
